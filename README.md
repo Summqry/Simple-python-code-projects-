@@ -1,1 +1,1 @@
-A simple Python multiple-choice quiz application that presents questions and tracks your score. Answer each question by selecting from multiple options, and the program will display your final score at the end. Perfect for learning and testing knowledge on various topics. To run the quiz, execute python shortquiz.py from your terminal.
+this is quiz game 😂
